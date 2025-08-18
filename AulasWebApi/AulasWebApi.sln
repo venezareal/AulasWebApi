@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36327.8 d17.14
+VisualStudioVersion = 17.14.36327.8
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AulasWebApi.WebApi", "AulasWebApi.WebApi\AulasWebApi.WebApi.csproj", "{688A5F2D-D811-4CBC-8330-6E6FAF182DAD}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AulasWebApi.Models", "AulasWebApi.Models\AulasWebApi.Models.csproj", "{D55CAC50-66C0-4E3F-BD5B-A59363AC5CFB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AulasWebApi.Services", "AulasWebApi.Services\AulasWebApi.Services.csproj", "{B3653E7D-F47D-4F31-BA48-DDD519D2AC1F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{D55CAC50-66C0-4E3F-BD5B-A59363AC5CFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D55CAC50-66C0-4E3F-BD5B-A59363AC5CFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D55CAC50-66C0-4E3F-BD5B-A59363AC5CFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3653E7D-F47D-4F31-BA48-DDD519D2AC1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3653E7D-F47D-4F31-BA48-DDD519D2AC1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3653E7D-F47D-4F31-BA48-DDD519D2AC1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3653E7D-F47D-4F31-BA48-DDD519D2AC1F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
